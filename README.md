@@ -9,6 +9,7 @@ J'ai utilisé l'API **[Open-Meteo](https://open-meteo.com/)**. C'est une platefo
 *   **Pas de clé API :** Contrairement à la plupart des services, tu n'as pas besoin de t'inscrire ou d'avoir un jeton secret.
 *   **Archive Historique :** Elle permet de remonter dans le temps (ici, Janvier à Mars 2025).
 *   **Qualité de l'air :** Elle possède un service dédié pour la pollution (PM2.5, PM10, etc.).
+*   **5 villes de Madagascar suivies :** Antananarivo, Toamasina, Mahajanga, Antsiranana, et Fianarantsoa.
 
 ---
 
